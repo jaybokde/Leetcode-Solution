@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/jaybokde/Leetcode-Solution/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/jaybokde/Leetcode-Solution/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/jaybokde/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/jaybokde/Leetcode-Solution/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/jaybokde/Leetcode-Solution/tree/master/0011-container-with-most-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/jaybokde/Leetcode-Solution/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
