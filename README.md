@@ -83,10 +83,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/jaybokde/Leetcode-Solution/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/jaybokde/Leetcode-Solution/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/jaybokde/Leetcode-Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jaybokde/Leetcode-Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/jaybokde/Leetcode-Solution/tree/master/0852-peak-index-in-a-mountain-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jaybokde/Leetcode-Solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
