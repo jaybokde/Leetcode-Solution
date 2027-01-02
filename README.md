@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/jaybokde/Leetcode-Solution/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/jaybokde/Leetcode-Solution/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/jaybokde/Leetcode-Solution/tree/master/1796-second-largest-digit-in-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/jaybokde/Leetcode-Solution/tree/master/0278-first-bad-version) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/jaybokde/Leetcode-Solution/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
